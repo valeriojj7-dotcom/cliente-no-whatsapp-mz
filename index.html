@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cliente no WhatsApp MZ — Catálogo digital e pedidos pelo WhatsApp</title>
+<meta name="description" content="Para salões, restaurantes, lojas, ginásios e clínicas em Moçambique: catálogo/menu digital, Facebook e Google organizados e mensagens prontas. Entrega em 48h após dados e pagamento inicial.">
+<style>
+:root{--verde:#075e54;--verde2:#128c7e;--claro:#25d366;--fundo:#f7f5ef;--texto:#17211d;--muted:#5b6b63;--cartao:#fff;--linha:#e4e0d4;--destaque:#f2b705}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--texto);line-height:1.55}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;background:rgba(247,245,239,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha);z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.logo{font-weight:800;font-size:1.05rem;color:var(--verde)}
+.logo span{color:var(--verde2)}
+.btn{display:inline-block;background:var(--verde2);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:999px;border:0;cursor:pointer;font-size:1rem}
+.btn:hover{background:var(--verde)}
+.btn.claro{background:var(--claro);color:#06351f}
+.btn.ghost{background:transparent;color:var(--verde);border:2px solid var(--verde2)}
+.hero{padding:52px 0 40px;background:linear-gradient(160deg,#063f38,#075e54 55%,#128c7e);color:#fff}
+.hero .kicker{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:700;color:#bff0d2}
+.hero h1{font-size:clamp(1.9rem,5.5vw,3.2rem);line-height:1.12;margin:12px 0 14px;max-width:18ch}
+.hero p{max-width:56ch;color:#e6f4ec;font-size:1.06rem}
+.hero .acoes{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+.hero .nota{margin-top:16px;font-size:.9rem;color:#cfe9d8}
+section{padding:46px 0}
+h2{font-size:clamp(1.45rem,3.5vw,2rem);line-height:1.2;margin-bottom:10px;color:var(--verde)}
+.sub{color:var(--muted);max-width:62ch;margin-bottom:26px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--cartao);border:1px solid var(--linha);border-radius:18px;padding:22px;box-shadow:0 6px 22px rgba(7,94,84,.06)}
+.card h3{margin-bottom:8px;font-size:1.08rem}
+.card p{color:var(--muted);font-size:.96rem}
+.icone{width:44px;height:44px;border-radius:12px;background:#e3f6ec;display:grid;place-items:center;font-size:1.3rem;margin-bottom:14px}
+.preco{font-size:2rem;font-weight:800;color:var(--verde);margin:10px 0 2px}
+.preco small{font-size:.95rem;color:var(--muted);font-weight:600}
+.card ul{list-style:none;margin:14px 0 20px}
+.card li{padding:6px 0 6px 26px;position:relative;color:#33413a;font-size:.96rem}
+.card li::before{content:"✓";position:absolute;left:0;color:var(--verde2);font-weight:800}
+.card.destaque{border:2px solid var(--verde2);position:relative}
+.selo{position:absolute;top:-13px;left:20px;background:var(--destaque);color:#3a2c00;font-weight:800;font-size:.78rem;padding:4px 12px;border-radius:999px}
+.passos{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));counter-reset:p}
+.passo{background:var(--cartao);border:1px solid var(--linha);border-radius:18px;padding:20px}
+.passo::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--verde);color:#fff;font-weight:800;margin-bottom:12px}
+.passo h3{font-size:1rem;margin-bottom:6px}.passo p{color:var(--muted);font-size:.94rem}
+details{background:var(--cartao);border:1px solid var(--linha);border-radius:14px;padding:16px 20px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--muted);margin-top:8px}
+.cta-final{background:var(--verde);color:#fff;border-radius:24px;padding:38px 26px;text-align:center}
+.cta-final h2{color:#fff}.cta-final p{color:#d9efe1;max-width:52ch;margin:0 auto 22px}
+footer{padding:30px 0 44px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--linha)}
+@media(max-width:560px){.hero{padding:40px 0 34px}.btn{width:100%;text-align:center}.nav .btn{width:auto;padding:10px 16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="logo">Cliente no <span>WhatsApp MZ</span></div>
+  <a class="btn" data-whatsapp href="#pacotes">Pedir pelo WhatsApp</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <p class="kicker">Para pequenos negócios em Moçambique</p>
+  <h1>O teu negócio organizado para receber pedidos pelo WhatsApp</h1>
+  <p>Catálogo ou menu digital com preços, página Facebook e perfil Google arrumados, e mensagens prontas para responder rápido — sem o cliente ficar à espera e desistir.</p>
+  <div class="acoes">
+    <a class="btn claro" data-whatsapp href="#pacotes">Quero organizar o meu negócio</a>
+    <a class="btn ghost" href="#pacotes" style="color:#fff;border-color:#fff">Ver pacotes e preços</a>
+  </div>
+  <p class="nota">Entrega em 48h depois de recebermos os teus dados e o pagamento inicial. Pagamento por M-Pesa, em duas partes.</p>
+</div></div>
+
+<section><div class="wrap">
+  <h2>Reconheces isto?</h2>
+  <p class="sub">Se vendes pelo telemóvel mas tudo está espalhado, estás a perder pedidos todos os dias — não por falta de clientes, mas por falta de organização.</p>
+  <div class="grid">
+    <div class="card"><div class="icone">💬</div><h3>Preços só na conversa</h3><p>Cada cliente pergunta o mesmo e tu respondes um a um, enquanto trabalhas.</p></div>
+    <div class="card"><div class="icone">📄</div><h3>Sem catálogo nem menu</h3><p>Não há um link único para enviar com produtos, serviços e preços.</p></div>
+    <div class="card"><div class="icone">📍</div><h3>Facebook/Google desatualizados</h3><p>Sem horário, localização ou botão de WhatsApp, quem procura não te encontra.</p></div>
+    <div class="card"><div class="icone">⏰</div><h3>Respostas lentas</h3><p>Sem mensagens prontas, cada resposta demora — e o cliente compra noutro sítio.</p></div>
+  </div>
+</div></section>
+
+<section id="pacotes" style="background:#fff;border-block:1px solid var(--linha)"><div class="wrap">
+  <h2>Pacotes e preços</h2>
+  <p class="sub">Preço fechado, sem surpresas. Pagas metade no início e o resto na entrega, por M-Pesa. Domínio/alojamento, quando aplicável, é à parte e dito antes de avançares.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Essencial</h3>
+      <div class="preco">1.999 MT</div>
+      <p><small>1.000 MT no início + 999 MT na entrega</small></p>
+      <ul>
+        <li>Catálogo/menu digital com produtos, serviços e preços</li>
+        <li>Botão direto para o teu WhatsApp</li>
+        <li>Perfil WhatsApp Business organizado</li>
+        <li>10 mensagens prontas de venda</li>
+      </ul>
+      <a class="btn ghost" data-whatsapp data-msg="Olá! Quero o pacote Essencial (1.999 MT) do Cliente no WhatsApp MZ para o meu negócio." href="#pacotes">Quero o Essencial</a>
+    </div>
+    <div class="card destaque">
+      <span class="selo">Mais completo</span>
+      <h3>Completo</h3>
+      <div class="preco">3.499 MT</div>
+      <p><small>1.750 MT no início + 1.749 MT na entrega</small></p>
+      <ul>
+        <li>Tudo do Essencial</li>
+        <li>Página/perfil Facebook organizado + 3 posts de arranque</li>
+        <li>Perfil Google organizado com os teus dados</li>
+        <li>20 mensagens prontas, incluindo cobrança e lembretes</li>
+        <li>Sessão de ajuste 7 dias depois da entrega</li>
+      </ul>
+      <a class="btn" data-whatsapp data-msg="Olá! Quero o pacote Completo (3.499 MT) do Cliente no WhatsApp MZ para o meu negócio." href="#pacotes">Quero o Completo</a>
+    </div>
+    <div class="card">
+      <h3>Site completo</h3>
+      <div class="preco">4.999 MT</div>
+      <p><small>2.500 MT no início + 2.499 MT na entrega</small></p>
+      <ul>
+        <li>Site de 1 página profissional do teu negócio</li>
+        <li>Serviços, fotos, localização e botão WhatsApp</li>
+        <li>Domínio/alojamento à parte, combinado antes</li>
+      </ul>
+      <a class="btn ghost" data-whatsapp data-msg="Olá! Quero saber mais sobre o site completo (4.999 MT)." href="#pacotes">Quero o site</a>
+    </div>
+  </div>
+  <p class="sub" style="margin-top:22px"><strong>Gestão mensal opcional: 499 MT/mês</strong> — 8 posts escritos por mês, atualização de preços/catálogo 2x por mês e mensagens de reativação. Sem permanência obrigatória. Para quem cobra mensalidades ou fiado, também organizamos com o Cobrança Certa (grátis até 2 registos; Pro 200 MT/mês).</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Como funciona</h2>
+  <p class="sub">Simples, tudo pelo telemóvel. O prazo de 48h começa quando tivermos os teus dados completos e o pagamento inicial confirmado.</p>
+  <div class="passos">
+    <div class="passo"><h3>Conversa e pacote</h3><p>Falas connosco no WhatsApp, mostramos um exemplo e escolhes o pacote.</p></div>
+    <div class="passo"><h3>Dados do negócio</h3><p>Envias nome, serviços/produtos com preços, horário, localização e 5–10 fotos reais.</p></div>
+    <div class="passo"><h3>Construção em 48h</h3><p>Montamos o catálogo, organizamos os perfis e preparamos as mensagens.</p></div>
+    <div class="passo"><h3>Entrega e uso</h3><p>Confirmas, pagas o restante e recebes instruções simples para usar todos os dias.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Perguntas frequentes</h2>
+  <p class="sub">Transparência primeiro: entregamos organização e canal de pedidos — não prometemos clientes nem vendas garantidas.</p>
+  <details><summary>Isso garante mais clientes?</summary><p>Não. Ninguém honesto pode garantir isso. O que entregamos é o teu negócio organizado para receber e responder pedidos sem perder tempo: catálogo com preços, perfis arrumados e mensagens prontas. Vender continua a depender do teu produto, preço e atendimento.</p></details>
+  <details><summary>Preciso de computador?</summary><p>Não. Todo o processo é pelo telemóvel: conversa, envio de fotos e preços, e uso diário no WhatsApp.</p></details>
+  <details><summary>Como pago?</summary><p>Por M-Pesa, em duas partes: metade no início e o restante na entrega, depois de confirmares o trabalho. Os dados de pagamento são enviados na conversa privada quando confirmares que queres avançar.</p></details>
+  <details><summary>E se eu não tiver fotos nem preços organizados?</summary><p>Ajudamos-te com uma lista simples do que enviar. Não inventamos preços nem usamos fotos falsas do teu negócio — o conteúdo tem de ser real.</p></details>
+  <details><summary>Vocês ficam com a minha conta?</summary><p>Não. As contas são tuas. Nunca pedimos a tua palavra-passe no chat; guiamos-te passo a passo no teu telemóvel quando for preciso.</p></details>
+  <details><summary>Posso parar a gestão mensal?</summary><p>Sim. A gestão de 499 MT/mês é opcional e sem permanência: paras quando quiseres, e o catálogo e perfis continuam teus.</p></details>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="cta-final">
+    <h2>Pronto para organizar o teu negócio?</h2>
+    <p>Fala connosco no WhatsApp, diz o tipo de negócio que tens e mostramos-te um exemplo antes de decidires.</p>
+    <a class="btn claro" data-whatsapp href="#pacotes">Falar no WhatsApp</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p><strong>Cliente no WhatsApp MZ</strong> — serviço de organização digital para pequenos negócios em Moçambique. Entrega em 48h após dados completos e pagamento inicial. Sem promessas de vendas ou clientes garantidos.</p>
+</div></footer>
+
+<script>
+/* CONFIGURAR antes de publicar: número WhatsApp comercial no formato internacional, só dígitos.
+   Exemplo de formato: 2588XXXXXXXX — deixar vazio até o Valerio aprovar o número do CTA.
+   Com vazio, os botões mostram aviso em vez de abrir número errado/inventado. */
+const WHATSAPP_NUMERO = "258844551612";
+const MSG_PADRAO = "Olá! Vi o Cliente no WhatsApp MZ e quero organizar o meu negócio para receber pedidos pelo WhatsApp.";
+document.querySelectorAll("[data-whatsapp]").forEach(function(a){
+  a.addEventListener("click", function(e){
+    e.preventDefault();
+    if(!WHATSAPP_NUMERO){ alert("Contacto WhatsApp a configurar. Fala connosco pela página onde viste este anúncio."); return; }
+    const msg = encodeURIComponent(a.dataset.msg || MSG_PADRAO);
+    window.open("https://wa.me/" + WHATSAPP_NUMERO + "?text=" + msg, "_blank");
+  });
+});
+</script>
+</body>
+</html>
